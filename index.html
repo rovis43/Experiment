@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choice Experiment</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen">
+        <h2>Choice Experiment</h2>
+        <input type="text" id="participant-name" placeholder="Enter Participant Name">
+        <button id="start-btn" disabled>Start</button>
+    </div>
+
+    <!-- Experiment Screen -->
+    <div id="experiment-screen" class="screen" style="display: none;">
+        <div class="stats">
+            <span>Trial: <span id="trial-counter">-</span></span>
+            <span>Last Reward: <span id="last-reward">-</span></span>
+            <span>Balance: <span id="balance">0</span></span>
+        </div>
+        <div class="grid">
+            <button class="choice-btn" data-choice="0">1</button>
+            <button class="choice-btn" data-choice="1">2</button>
+            <button class="choice-btn" data-choice="2">3</button>
+            <button class="choice-btn" data-choice="3">4</button>
+        </div>
+    </div>
+
+    <!-- Final Screen -->
+    <div id="final-screen" class="screen" style="display: none;">
+        <h2>Experiment completed.</h2>
+        <p>Thank you!</p>
+        <p>Good bye.</p>
+    </div>
+    <p id="data-status" role="status">Loading experiment data...</p>
+    <!-- <script src="config_matrix.js"></script> -->
+    <!-- <script src="experiment_matrix.js"></script> -->
+    <!-- <script src="experiment_csv.js"></script> -->
+    <script src="experiment_json.js"></script>
+
+</body>
+</html>
