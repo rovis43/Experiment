@@ -1,0 +1,152 @@
+[
+  {
+    "trial": 1,
+    "values": [
+      200,
+      100,
+      1050,
+      650
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 2,
+    "values": [
+      200,
+      100,
+      -200,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 3,
+    "values": [
+      200,
+      100,
+      -200,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 4,
+    "values": [
+      200,
+      100,
+      -200,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 5,
+    "values": [
+      -1050,
+      -650,
+      -200,
+      -100
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 6,
+    "values": [
+      200,
+      100,
+      -200,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 7,
+    "values": [
+      200,
+      100,
+      1050,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 8,
+    "values": [
+      -1050,
+      -650,
+      -200,
+      -100
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 9,
+    "values": [
+      200,
+      100,
+      -200,
+      650
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 10,
+    "values": [
+      200,
+      100,
+      -200,
+      -100
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  }
+]

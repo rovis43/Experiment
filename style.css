@@ -1,7 +1,23 @@
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("fonts/ibm-plex-sans-400.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "IBM Plex Sans";
+    src: url("fonts/ibm-plex-sans-700.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+}
+
 body {
     margin: 0;
     background: #dddddd;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -25,6 +41,7 @@ body {
     margin-bottom: 40px;
     font-size: 1.2rem;
     font-weight: bold;
+    font-variant-numeric: tabular-nums;
 }
 
 .grid {
@@ -42,11 +59,60 @@ body {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    transition: background 0.1s;
+    transition: background 0.1s, opacity 0.1s;
 }
 
 .choice-btn:active {
     background: #222222;
+}
+
+.choice-btn:disabled {
+    background: #666666;
+    cursor: not-allowed;
+    opacity: 0.45;
+}
+
+.choice-btn.showing-outcome {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+}
+
+.choice-btn:disabled.showing-outcome {
+    opacity: 1;
+}
+
+.choice-btn:disabled:hover,
+.choice-btn:disabled:active {
+    background: #666666;
+    transform: none;
+}
+
+#continue-btn {
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+#instructions-screen {
+    padding: 24px;
+    box-sizing: border-box;
+}
+
+#game-instructions {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+#game-instructions .linha-recuada {
+    text-indent: 2em;;
+    display: inline-block;
+}
+
+#instructions-start-btn {
+    padding: 10px 18px;
+    font-size: 1.2rem;
+    cursor: pointer;
 }
 
 input, #start-btn {

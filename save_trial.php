@@ -22,12 +22,16 @@ if ($data === null) {
 // Required fields
 $required = [
     "participant",
+    "participant_id",
+    "game_id",
     "trial",
     "choice",
     "value",
     "cue",
     "rt",
-    "balance"
+    "balance",
+    "deck_id",
+    "scale_factor"
 ];
 
 foreach ($required as $field) {
@@ -41,10 +45,57 @@ foreach ($required as $field) {
     }
 }
 
+if (
+    !is_string($data["participant_id"]) ||
+    !preg_match('/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/', $data["participant_id"])
+) {
+    http_response_code(400);
+    echo json_encode([
+        "success" => false,
+        "message" => "Invalid participant ID."
+    ]);
+    exit;
+}
+
+if (!is_string($data["game_id"]) || !preg_match('/^[A-Za-z0-9_-]+$/', $data["game_id"])) {
+    http_response_code(400);
+    echo json_encode([
+        "success" => false,
+        "message" => "Invalid game ID."
+    ]);
+    exit;
+}
+
+if (!is_string($data["deck_id"]) || !in_array($data["deck_id"], ["A", "B", "C", "D"], true)) {
+    http_response_code(400);
+    echo json_encode([
+        "success" => false,
+        "message" => "Invalid deck ID."
+    ]);
+    exit;
+}
+
+if (
+    (!is_int($data["scale_factor"]) && !is_float($data["scale_factor"])) ||
+    !is_finite((float) $data["scale_factor"]) ||
+    !in_array((float) $data["scale_factor"], [1.0, 0.4, 0.6, 0.8, 1.2, 1.4, 1.6, 1.8, 2.0], true)
+) {
+    http_response_code(400);
+    echo json_encode([
+        "success" => false,
+        "message" => "Invalid scale factor."
+    ]);
+    exit;
+}
+
 // Clean participant name
-$participant = preg_replace('/[^A-Za-z0-9]/', '', $data["participant"]);
-if ($participant == "") {
-    $participant = "unknown";
+if (!is_string($data["participant"])) {
+    http_response_code(400);
+    echo json_encode([
+        "success" => false,
+        "message" => "Invalid participant name."
+    ]);
+    exit;
 }
 
 $resultsDir = __DIR__ . "/results";
@@ -52,7 +103,43 @@ if (!is_dir($resultsDir)) {
     mkdir($resultsDir, 0775, true);
 }
 
-$filename = $resultsDir . "/" . $participant . ".csv";
+$filename = $resultsDir . "/" . $data["participant_id"] . ".csv";
+$header = [
+    "Date",
+    "Game_ID",
+    "Participant",
+    "Trial",
+    "Choice",
+    "Deck_ID",
+    "Scale_Factor",
+    "Cue",
+    "ReactionTime_ms",
+    "Value",
+    "Balance"
+];
+
+if (file_exists($filename)) {
+    $existingFile = fopen($filename, "r");
+    if (!$existingFile) {
+        http_response_code(500);
+        echo json_encode([
+            "success" => false,
+            "message" => "Cannot read existing results file."
+        ]);
+        exit;
+    }
+    $existingHeader = fgetcsv($existingFile);
+    fclose($existingFile);
+
+    if ($existingHeader !== $header) {
+        http_response_code(500);
+        echo json_encode([
+            "success" => false,
+            "message" => "Existing participant results file has an incompatible header."
+        ]);
+        exit;
+    }
+}
 
 // Create file with header if it doesn't exist
 $newFile = !file_exists($filename);
@@ -68,28 +155,22 @@ if (!$fp) {
 }
 
 if ($newFile) {
-    fputcsv($fp, [
-        "Date",
-        "Participant",
-        "Trial",
-        "Choice",
-        "Value",
-        "Cue",
-        "ReactionTime_ms",
-        "Balance"
-    ]);
+    fputcsv($fp, $header);
 }
 
 // write one trial
 fputcsv($fp, [
     date("Y-m-d H:i:s"),
-    $participant,
+    $data["game_id"],
+    $data["participant"],
     intval($data["trial"]),
     intval($data["choice"]),
-    floatval($data["value"]),
+    $data["deck_id"],
+    floatval($data["scale_factor"]),
     $data["cue"],
     intval($data["rt"]),
-    floatval($data["balance"])
+    floatval($data["value"]),
+    floatval($data["balance"]),
 ]);
 
 fclose($fp);

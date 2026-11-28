@@ -1,0 +1,152 @@
+[
+  {
+    "trial": 1,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 2,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 3,
+    "values": [
+      -50,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 4,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 5,
+    "values": [
+      -200,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 6,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 7,
+    "values": [
+      -100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 8,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 9,
+    "values": [
+      -150,
+      -1150,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "noisy.mp3"
+    ]
+  },
+  {
+    "trial": 10,
+    "values": [
+      -250,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "noisy.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  }
+]
