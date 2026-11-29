@@ -14,6 +14,8 @@ let participantId = "";
 let startTime = 0;
 let waitingForResponse = false;
 let deckDrawCounts = [];
+let sessionTrials = [];
+let backendSaveFailed = false;
 
 const sounds = {
     "silent.mp3": new Audio("silent.mp3"),
@@ -323,6 +325,27 @@ function playCue(filename) {
     });
 }
 
+function downloadSessionCSV() {
+    const header = [
+        "Date", "Game_ID", "Participant", "Trial", "Choice",
+        "Deck_ID", "Scale_Factor", "Cue", "ReactionTime_ms", "Value", "Balance"
+    ];
+    const escapeCsv = value => `"${String(value).replace(/"/g, '""')}"`;
+    const rows = sessionTrials.map(row => [
+        row.date, row.game_id, row.participant, row.trial, row.choice,
+        row.deck_id, row.scale_factor, row.cue, row.rt, row.value, row.balance
+    ].map(escapeCsv).join(","));
+
+    const csvContent = "\uFEFF" + [header.join(","), ...rows].join("\n");
+    const blob = new Blob([csvContent], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = `${participantId || "experiment"}.csv`;
+    link.click();
+    URL.revokeObjectURL(url);
+}
+
 async function saveTrialData(choice, value, cue, rt, deckId) {
     const result = {
         participant: participantName,
@@ -338,18 +361,44 @@ async function saveTrialData(choice, value, cue, rt, deckId) {
         scale_factor: scaleFactor
     };
 
+    sessionTrials.push({
+        date: new Date().toISOString().replace("T", " ").slice(0, 19),
+        ...result
+    });
+
     try {
-        await fetch("save_trial.php", {
+        const response = await fetch("save_trial.php", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify(result)
+            body: JSON.stringify(result),
+            keepalive: true
         });
+        if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+        }
     } catch (error) {
+        backendSaveFailed = true;
         console.error("Save failed:", error);
     }
+
 }
 
 function endExperiment() {
     screens.experiment.style.display = "none";
     screens.final.style.display = "flex";
+
+    const downloadBtn = document.getElementById("download-csv-btn");
+    const saveSummary = document.getElementById("save-summary");
+    if (downloadBtn) {
+        downloadBtn.style.display = "inline-block";
+        downloadBtn.onclick = downloadSessionCSV;
+    }
+    if (backendSaveFailed) {
+        if (saveSummary) {
+            saveSummary.textContent = "Não foi possível enviar os dados automaticamente. Clique abaixo para baixar o arquivo CSV e envie ao pesquisador.";
+        }
+        downloadSessionCSV();
+    } else if (saveSummary) {
+        saveSummary.textContent = "Dados registrados com sucesso.";
+    }
 }
