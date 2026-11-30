@@ -148,5 +148,1355 @@
       "silent.mp3",
       "silent.mp3"
     ]
+  },
+  {
+    "trial": 11,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 12,
+    "values": [
+      -250,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 13,
+    "values": [
+      100,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 14,
+    "values": [
+      -150,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 15,
+    "values": [
+      -100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 16,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 17,
+    "values": [
+      -200,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 18,
+    "values": [
+      -50,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 19,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 20,
+    "values": [
+      100,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 21,
+    "values": [
+      100,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 22,
+    "values": [
+      -200,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 23,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 24,
+    "values": [
+      -250,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 25,
+    "values": [
+      100,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 26,
+    "values": [
+      -100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 27,
+    "values": [
+      -150,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 28,
+    "values": [
+      -50,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 29,
+    "values": [
+      100,
+      100,
+      -25,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 30,
+    "values": [
+      100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 31,
+    "values": [
+      -250,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 32,
+    "values": [
+      -100,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 33,
+    "values": [
+      -150,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 34,
+    "values": [
+      100,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 35,
+    "values": [
+      100,
+      100,
+      25,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 36,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 37,
+    "values": [
+      -50,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 38,
+    "values": [
+      -200,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 39,
+    "values": [
+      100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 40,
+    "values": [
+      100,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 41,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 42,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 43,
+    "values": [
+      -50,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 44,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 45,
+    "values": [
+      -200,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 46,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 47,
+    "values": [
+      -100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 48,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 49,
+    "values": [
+      -150,
+      -1150,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 50,
+    "values": [
+      -250,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 51,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 52,
+    "values": [
+      -250,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 53,
+    "values": [
+      100,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 54,
+    "values": [
+      -150,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 55,
+    "values": [
+      -100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 56,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 57,
+    "values": [
+      -200,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 58,
+    "values": [
+      -50,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 59,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 60,
+    "values": [
+      100,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 61,
+    "values": [
+      100,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 62,
+    "values": [
+      -200,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 63,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 64,
+    "values": [
+      -250,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 65,
+    "values": [
+      100,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 66,
+    "values": [
+      -100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 67,
+    "values": [
+      -150,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 68,
+    "values": [
+      -50,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 69,
+    "values": [
+      100,
+      100,
+      -25,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 70,
+    "values": [
+      100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 71,
+    "values": [
+      -250,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 72,
+    "values": [
+      -100,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 73,
+    "values": [
+      -150,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 74,
+    "values": [
+      100,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 75,
+    "values": [
+      100,
+      100,
+      25,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 76,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 77,
+    "values": [
+      -50,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 78,
+    "values": [
+      -200,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 79,
+    "values": [
+      100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 80,
+    "values": [
+      100,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 81,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 82,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 83,
+    "values": [
+      -50,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 84,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 85,
+    "values": [
+      -200,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 86,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 87,
+    "values": [
+      -100,
+      100,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 88,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 89,
+    "values": [
+      -150,
+      -1150,
+      0,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 90,
+    "values": [
+      -250,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 91,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 92,
+    "values": [
+      -250,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 93,
+    "values": [
+      100,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 94,
+    "values": [
+      -150,
+      -1150,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 95,
+    "values": [
+      -100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 96,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 97,
+    "values": [
+      -200,
+      100,
+      25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 98,
+    "values": [
+      -50,
+      100,
+      -25,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 99,
+    "values": [
+      100,
+      100,
+      50,
+      50
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
+  },
+  {
+    "trial": 100,
+    "values": [
+      100,
+      100,
+      0,
+      -200
+    ],
+    "cues": [
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3",
+      "silent.mp3"
+    ]
   }
 ]

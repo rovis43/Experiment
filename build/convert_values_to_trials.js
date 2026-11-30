@@ -3,16 +3,16 @@ const path = require("node:path");
 
 const choiceCount = 4;
 const naturalOrder = new Intl.Collator(undefined, { numeric: true, sensitivity: "base" });
+const experimentDirectory = path.resolve(__dirname, "..");
 
 function outputPathFor(inputPath) {
-    const inputDirectory = path.dirname(inputPath);
     const inputName = path.basename(inputPath, path.extname(inputPath));
     const suffix = inputName.startsWith("values")
         ? inputName.slice("values".length)
         : inputName;
     const outputName = suffix ? `trials_${suffix}.json` : "trials.json";
 
-    return path.join(inputDirectory, outputName);
+    return path.join(experimentDirectory, outputName);
 }
 
 function discoverCSVFiles(directory) {
@@ -52,7 +52,7 @@ function conversionPlanFromArguments(args) {
         const directory = process.cwd();
         return {
             jobs: conversionJobsFor(discoverCSVFiles(directory)),
-            manifestDirectory: directory
+            manifestDirectory: experimentDirectory
         };
     }
 
@@ -64,7 +64,7 @@ function conversionPlanFromArguments(args) {
         const directory = path.resolve(args[1]);
         return {
             jobs: conversionJobsFor(discoverCSVFiles(directory)),
-            manifestDirectory: directory
+            manifestDirectory: experimentDirectory
         };
     }
 

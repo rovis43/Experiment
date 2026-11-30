@@ -1,0 +1,26 @@
+[
+  {
+    "id": "IGTnosound",
+    "label": "Jogo 1",
+    "file": "trials_IGTnosound.json",
+    "sound": false
+  },
+  {
+    "id": "IGTwithsound",
+    "label": "Jogo 2",
+    "file": "trials_IGTwithsound.json",
+    "sound": true
+  },
+  {
+    "id": "SGTnosound",
+    "label": "Jogo 3",
+    "file": "trials_SGTnosound.json",
+    "sound": false
+  },
+  {
+    "id": "SGTwithsound",
+    "label": "Jogo 4",
+    "file": "trials_SGTwithsound.json",
+    "sound": true
+  }
+]
