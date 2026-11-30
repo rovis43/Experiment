@@ -96,6 +96,7 @@ body {
 #instructions-screen {
     padding: 24px;
     box-sizing: border-box;
+    max-width: 900px;
 }
 
 #game-instructions {
