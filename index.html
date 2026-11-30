@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de Tomada de Decisão</title>
+
+    <link rel="preload" href="fonts/ibm-plex-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/ibm-plex-sans-700.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen" class="screen">
+        <h1 align="center">Experimento <br><br> Tomada de Decisão</h1>
+        <input type="text" id="participant-name" placeholder="Digite seu nome" lang="pt-BR">
+        <button id="start-btn" type="button" disabled>Continuar</button>
+    </div>
+
+    <!-- Instructions Screen -->
+    <div id="instructions-screen" class="screen" style="display: none;">
+        <h1>Instruções</h1>
+        <p id="game-instructions" lang="pt-BR">
+            <span class="linha-recuada"> <strong>Ligue o som do seu computador.</strong> Existem jogos com som e sem som. 
+            Você ouvirá sons dependendo de suas escolhas e do jogo. É importante saber que os sons são irrelevantes.</span><br>
+            <span class="linha-recuada">Você jogará 4 jogos durante o experimento. Em cada jogo você terá um saldo inicial para poder jogar. 
+            Você deve continuar jogando mesmo que o saldo fique negativo.</span>
+            <span class="linha-recuada">O objetivo do jogo é ganhar a maior quantidade de dinheiro possível e, caso não consiga ganhar, evite perder dinheiro o máximo que puder. 
+            Não direi por quanto tempo o jogo dura. Você deve continuar jogando até que o jogo termine.</span><br>
+            <span class="linha-recuada">O computador não faz você perder dinheiro de forma aleatória. 
+            Mas, não há como saber quando o computador te fará perder dinheiro.
+            Tudo o que posso dizer é que você pode perder dinheiro com todos os baralhos, mas alguns baralhos farão você perder mais dinheiro do que outros. 
+            Você pode ganhar dinheiro caso evite os piores baralhos e continue nos melhores baralhos.</span>
+        </p>
+        <button id="instructions-start-btn" type="button">Iniciar jogo 1</button>
+    </div>
+
+    <!-- Experiment Screen -->
+    <div id="experiment-screen" class="screen" style="display: none;">
+        <h2 id="game-label"></h2>
+        <div class="stats">
+            <span>Último Resultado: <span id="last-reward">R$ 0</span></span>
+            <span>Saldo: <span id="balance">R$ 2000</span></span>
+        </div>
+        <div class="grid">
+            <button class="choice-btn" data-choice="0">A</button>
+            <button class="choice-btn" data-choice="1">B</button>
+            <button class="choice-btn" data-choice="2">C</button>
+            <button class="choice-btn" data-choice="3">D</button>
+        </div>
+    </div>
+
+    <!-- Game Transition Screen -->
+    <div id="game-transition-screen" class="screen" style="display: none;">
+        <h2 id="transition-title"></h2>
+        <p id="transition-message"></p>
+        <button id="continue-btn" type="button"></button>
+    </div>
+
+    <!-- Final Screen -->
+    <div id="final-screen" class="screen" style="display: none;">
+        <h2>Experimento completo</h2>
+        <p>Obrigado!</p>
+        <p>Até a próxima.</p>
+        <p id="save-summary" role="status"></p>
+        <button id="download-csv-btn" type="button" style="display: none;">Baixar resultados (CSV)</button>
+    </div>
+    <!-- Shows Trials-->
+    <p id="data-status" role="status">Loading experiment data...</p>
+    <script src="experiment_json.js"></script>
+
+</body>
+</html>
