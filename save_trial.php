@@ -98,7 +98,7 @@ if (!is_string($data["participant"])) {
     exit;
 }
 
-$resultsDir = __DIR__ . "/results";
+$resultsDir = dirname(__DIR__) . "/results";
 if (!is_dir($resultsDir)) {
     mkdir($resultsDir, 0775, true);
 }
