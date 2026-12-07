@@ -20,10 +20,19 @@
     <!-- Instructions Screen -->
     <div id="instructions-screen" class="screen" style="display: none;">
         <h1>Instruções</h1>
+        <audio id="test-sound-audio" src="noisy.mp3" preload="auto"></audio>
+        <button
+        id="test-sound-btn"
+        type="button"
+        style="padding: 10px 18px; font-size: 1.1rem; cursor: pointer; margin-bottom: 14px;"
+        onclick="const audio = document.getElementById('test-sound-audio'); audio.currentTime = 0; audio.play();"
+        >
+        Testar som
+        </button>
         <p id="game-instructions" lang="pt-BR">
             <span class="linha-recuada"><strong>Ligue o som do seu computador.</strong> 
             Você jogará quatro jogos durante o experimento. 
-            Cada jogo você terá quatro opções de escolha. Você deve escolher uma das quatro opções.
+            Em cada jogo você terá quatro opções de escolha. Você deve escolher uma das quatro opções.
             Em cada jogo você terá um saldo inicial para poder jogar. 
             Você deve continuar jogando mesmo que o saldo fique negativo.</span>
             <span class="linha-recuada">Existem jogos com som e sem som. 
